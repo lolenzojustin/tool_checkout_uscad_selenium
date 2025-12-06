@@ -1,0 +1,44 @@
+# Ignore virtual environments
+venv/
+venv2/
+env/
+ENV/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore build folders (PyInstaller, cx_Freeze, Auto-py-to-exe)
+build/
+dist/
+*.spec
+
+# Ignore Selenium / Chrome / GoLogin profiles
+chromedriver/
+profile_gologin/
+profiles/
+chrome-data/
+*chrome-profile*/
+*.log
+
+# Ignore large binary files
+*.exe
+*.dll
+*.pak
+*.rar
+*.zip
+*.7z
+
+# Ignore temporary files
+*.log
+*.tmp
+*.bak
+test.py
+configs.json
+vantay.json
+*.json
+*.pem
+*.key
+*.env
